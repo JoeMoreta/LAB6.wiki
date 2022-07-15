@@ -59,6 +59,11 @@ Si se cumple puesto que una fuente de voltaje entrega la máxima transferencia d
 
 1200 Ω
 
+Calculo de error
+
+![image](https://user-images.githubusercontent.com/105671364/179269560-d6340116-6696-4653-b10e-0c2e6ca55e60.png)
+
+
 ## 5. VIDEO 
 
 
