@@ -69,3 +69,5 @@ Si se cumple puesto que una fuente de voltaje entrega la máxima transferencia d
 * Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
 
 https://drive.google.com/file/d/15UCq2JrPEKKB8SwajlmtTcE07nMiowaK/view
+
+https://www.canva.com/design/DAFGdHggO6w/vXyHeAC4gdIzsMPYm4XdcA/edit?utm_content=DAFGdHggO6w&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
