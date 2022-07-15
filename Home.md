@@ -27,6 +27,16 @@
 
 ### 3.2 Medidas de potencia simuladas
 
+![image](https://user-images.githubusercontent.com/105681693/179152569-eb9eadff-0c91-4360-9e28-638de9a2de5d.png)
+![image](https://user-images.githubusercontent.com/105681693/179152662-a5b22115-9269-4546-94f4-a50c76232710.png)
+![image](https://user-images.githubusercontent.com/105681693/179152710-5eae7157-5236-44c0-84bf-47e1776a0c84.png)
+![image](https://user-images.githubusercontent.com/105681693/179152792-f4e58653-1c3b-4cf6-8c5c-4448a16478dd.png)
+![image](https://user-images.githubusercontent.com/105681693/179152916-2dfd8317-be88-4957-b299-6381985de5ef.png)
+![image](https://user-images.githubusercontent.com/105681693/179152972-74b082e0-b3b0-48ed-a502-c9098ebfdef5.png)
+![image](https://user-images.githubusercontent.com/105681693/179153021-1dcd2674-8284-4eee-992a-32841e97d65c.png)
+![image](https://user-images.githubusercontent.com/105681693/179153090-1c9c36bb-837a-47b2-a785-b118209eb907.png)
+![image](https://user-images.githubusercontent.com/105681693/179153152-1c89012e-c428-4c31-857e-3ba125cbca3b.png)
+![image](https://user-images.githubusercontent.com/105681693/179153219-8277edb4-14ba-4e68-941e-b5609d50291e.png)
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 * ¿Se cumple el Teorema de la Máxima Transferencia de Potencia? Argumente su respuesta.
