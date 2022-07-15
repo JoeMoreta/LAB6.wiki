@@ -49,8 +49,7 @@
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 * ¿Se cumple el Teorema de la Máxima Transferencia de Potencia? Argumente su respuesta.
 
-Si se cumple puesto que una fuente de voltaje entrega la máxima transferencia de potencia a una resistencia de carga RL, cuando el valor de esta resistencia es igual a la resistencia interna de la fuente, RS, y como se observa la resistencia RL de 1kohm es la que mas se acerca a la resistencia RS 1.2kohm, y es con esta resistencia donde se obtiene la máxima transferencia de potencia.
-
+No se cumple puesto que una fuente de voltaje entrega la máxima transferencia de potencia a una resistencia de carga RL, cuando el valor de esta resistencia es igual a la resistencia interna de la fuente, RS, y como se observa la resistencia RL de 1kohm es la que mas se acerca a la resistencia RS 1.2kohm pero no es igual a la resistencia interna , y no se cumpliria la MTP.
 * ¿Cuál fue la potencia máxima en RL?
 
 0.0465 Watts
@@ -58,6 +57,11 @@ Si se cumple puesto que una fuente de voltaje entrega la máxima transferencia d
 * ¿Para qué valor de RL se obtiene la MTP?
 
 1000 Ω
+
+* Grafique la curva Potencia vs RL y comente.
+
+![image](https://user-images.githubusercontent.com/105671364/179282452-ab8db1fd-252c-4cad-9d5d-caefcdc59959.png)
+
 
 Calculo de error
 
