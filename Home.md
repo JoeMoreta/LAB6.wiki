@@ -57,7 +57,7 @@ Si se cumple puesto que una fuente de voltaje entrega la máxima transferencia d
 
 * ¿Para qué valor de RL se obtiene la MTP?
 
-1200 Ω
+1000 Ω
 
 Calculo de error
 
