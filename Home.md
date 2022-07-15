@@ -25,6 +25,8 @@
 ![image](https://user-images.githubusercontent.com/105696051/179149887-646cf688-bd1b-403d-8173-bd91cc9891c7.png)
 ![image](https://user-images.githubusercontent.com/105696051/179150066-823be5a9-00f2-40ad-98b6-78ec294241b7.png)
 
+### 3.2 Medidas de potencia simuladas
+
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 * ¿Se cumple el Teorema de la Máxima Transferencia de Potencia? Argumente su respuesta.
