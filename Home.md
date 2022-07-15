@@ -37,6 +37,13 @@
 ![image](https://user-images.githubusercontent.com/105681693/179153090-1c9c36bb-837a-47b2-a785-b118209eb907.png)
 ![image](https://user-images.githubusercontent.com/105681693/179153152-1c89012e-c428-4c31-857e-3ba125cbca3b.png)
 ![image](https://user-images.githubusercontent.com/105681693/179153219-8277edb4-14ba-4e68-941e-b5609d50291e.png)
+### Calcule la potencia consumida por RL, para cada valor dado y anote los resultados en la tabla 
+
+![image](https://user-images.githubusercontent.com/105671364/179154176-1ddbd882-2a4f-4c17-9f05-7d911ff22bc8.png)
+
+![image](https://user-images.githubusercontent.com/105671364/179154198-f6ea8c5d-6ebd-4bc5-8edc-09efda271e33.png)
+
+
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
 * ¿Se cumple el Teorema de la Máxima Transferencia de Potencia? Argumente su respuesta.
