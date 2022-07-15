@@ -43,6 +43,7 @@
 
 ![image](https://user-images.githubusercontent.com/105671364/179154198-f6ea8c5d-6ebd-4bc5-8edc-09efda271e33.png)
 
+![image](https://user-images.githubusercontent.com/105671364/179267446-ddf48f75-5da1-43ca-828c-00efeb97b70e.png)
 
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR 
